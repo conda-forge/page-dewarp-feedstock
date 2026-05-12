@@ -1,4 +1,4 @@
-{% set version = "0.2.7" %}
+{% set version = "0.3.4" %}
 
 package:
   name: page-dewarp
@@ -6,7 +6,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/p/page-dewarp/page_dewarp-{{ version }}.tar.gz
-  sha256: 4406c67845ee8789396d1b5ed264483a98aeb86ecaf9a02d8f5daf25d3a1fe73
+  sha256: 206f9ca5f9b81a9f29375d459d5f1e7017de472f5058208f11c98dbdc609ed1e
 
 build:
   entry_points:
@@ -18,7 +18,7 @@ build:
 requirements:
   host:
     - python {{ python_min }}
-    - pdm-backend
+    - uv-build
     - pip
   run:
     - python >={{ python_min }}
